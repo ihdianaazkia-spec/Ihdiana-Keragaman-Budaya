@@ -1,5 +1,6 @@
 import React from 'react';
 import { Maximize2, Play, RotateCcw, SlidersHorizontal, Volume2, VolumeX } from 'lucide-react';
+import { PWAInstallButton } from '../components/PWAInstallButton';
 import { ASSETS } from '../data/cultureData';
 
 interface TitleScreenProps {
@@ -78,6 +79,11 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
             <path d="M5 18L16 7" stroke="#365314" strokeWidth="1.2" opacity="0.5" />
           </svg>
         ))}
+      </div>
+
+      {/* Top-left Install App Button (auto-hides when already installed) */}
+      <div className="absolute left-[2.5%] top-[3%] z-20">
+        <PWAInstallButton variant="title" />
       </div>
 
       {/* Top-right Audio Settings, Sound & Fullscreen */}

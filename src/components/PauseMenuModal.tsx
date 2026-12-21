@@ -10,6 +10,7 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface PauseMenuModalProps {
   soundEnabled: boolean;
@@ -133,6 +134,8 @@ export const PauseMenuModal: React.FC<PauseMenuModalProps> = ({
               <Maximize2 className="h-4 w-4" />
               {isFullscreen ? 'Keluar Layar Penuh' : 'Layar Penuh'}
             </button>
+
+            <PWAInstallButton variant="menu" />
 
             <div className="mt-0.5 grid grid-cols-2 gap-2.5">
               <button

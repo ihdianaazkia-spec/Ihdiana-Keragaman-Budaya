@@ -138,7 +138,7 @@ export const CultureCardModal: React.FC<CultureCardModalProps> = ({
         <div className="scroll-warm flex-1 overflow-y-auto px-5 py-4">
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-[minmax(220px,300px)_1fr] sm:items-center">
             {/* Gambar Budaya Besar & Utuh */}
-            <div className="flex h-[220px] sm:h-[260px] w-full items-center justify-center rounded-2xl border-[3px] border-[#EED9BD] bg-gradient-to-b from-[#FFF8E7] via-[#FFFDF7] to-[#F7E6C4] p-4 shadow-inner">
+            <div className="flex h-[clamp(145px,40vh,248px)] w-full items-center justify-center rounded-2xl border-[3px] border-[#EED9BD] bg-gradient-to-b from-[#FFF8E7] via-[#FFFDF7] to-[#F7E6C4] p-3.5 shadow-inner">
               <img
                 src={item.image}
                 alt={item.name}
