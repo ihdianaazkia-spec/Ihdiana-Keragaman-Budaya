@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ekspedisi Budaya Nusantara",
+  "description": "Game edukasi petualangan interaktif keberagaman budaya Indonesia untuk siswa kelas V SD pada mata pelajaran Pendidikan Pancasila.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
